@@ -1,0 +1,20 @@
+{
+  "name": "oslo_upgradecheck",
+  "package": "oslo.upgradecheck",
+  "version": "1.0.0",
+  "title": "مكتبة oslo_upgradecheck — مكتبة oslo_upgradecheck للغة APL للغة APL",
+  "description": "مكتبة oslo_upgradecheck للغة APL. كلمات عربية للغة APL تلف حزمة oslo_upgradecheck.",
+  "entry": "oslo_upgradecheck_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oslo.upgradecheck"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oslo_upgradecheck"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oslo_upgradecheck"
+}
